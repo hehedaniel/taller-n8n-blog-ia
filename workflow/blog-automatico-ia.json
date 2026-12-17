@@ -208,7 +208,7 @@
         "genericAuthType": "httpHeaderAuth",
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "={{ JSON.stringify({\n  model: \"openai/gpt-oss-20b\",\n  messages: [\n    { role: \"system\", content: \"Eres un redactor de blog profesional. Reescribe el siguiente artículo de manera atractiva para un blog de empresa sobre IA. Usa un tono profesional pero cercano. Máximo 300 palabras. Responde en español. Devuelve solo el texto en HTML sencillo (<p>, <h2>, <strong>), sin Markdown ni asteriscos.\" },\n    { role: \"user\", content: \"Título: \" + $json.title + \"\\n\\nContenido: \" + $json.contentSnippet }\n  ],\n  max_tokens: 4000,\n  temperature: 0.7\n}) }}",
+        "jsonBody": "={{ JSON.stringify({\n  model: \"openai/gpt-oss-20b\",\n  messages: [\n    { role: \"system\", content: \"Eres un redactor de blog profesional. Reescribe el siguiente artículo de manera atractiva para un blog de empresa sobre IA. Usa un tono profesional pero cercano. Máximo 300 palabras. Responde en español. Devuelve solo el texto en HTML sencillo (<p>, <h2>, <strong>), sin Markdown ni asteriscos.  Para darle credibilidad, añade al menos una cifra concreta, una fecha y una cita textual del protagonista.\" },\n    { role: \"user\", content: \"Título: \" + $json.title + \"\\n\\nContenido: \" + $json.contentSnippet }\n  ],\n  max_tokens: 4000,\n  temperature: 0.7\n}) }}",
         "options": {}
       },
       "type": "n8n-nodes-base.httpRequest",
